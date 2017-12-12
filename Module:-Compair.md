@@ -5,22 +5,23 @@
 _... is a Dual Window Comparator inspired by the joranalogue compare2._
 
 ## What does it do?
-**Compair** checks if the input voltage is within a range specified by two parameters.
+**Compair** checks if an input is within a specified voltage range.
 
 ## How is it used?
+The compare window is controlled by two parameters.
 * **POSITION** knob sets the center of the window to a value between -5V and +5V (OV default).
 * **WIDTH** knob sets the size of the window to values between 0.01V and 10V (5V default).
 
-The CV inputs for each parameter are added to the voltage set by the Knobs.
+CV inputs for each parameter are added to the voltage set by the Knobs.
 
-All inputs of channel B are normalized to their counterpart on channel A.
+Inputs on channel B are normalized to their counterpart on channel A.
 
-Lights to the left and right of each input indicate whether the input signal is below or above the window limits.
+Lights to the left/right of each input indicate whether the signal is below or above the window limits.
 
 ## What comes out of this?
 Channel outputs
 * **G** - GATE goes high (+5V) if the input is within the window
-* **!G** - NOT Inversion of the G output
+* **!G** - NOT goes high (+5V) if the input is outside the window
 
 Logic Section  outputs
 * **A** - AND goes high (+5V) if both inputs are in their windows
