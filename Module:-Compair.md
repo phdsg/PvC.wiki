@@ -1,6 +1,6 @@
 # Compair
 
-![Compair](images/Compair.png)
+![Compair](images/CompairNew.png)
 
 _... is a Dual Window Comparator inspired by the joranalogue compare2._
 
