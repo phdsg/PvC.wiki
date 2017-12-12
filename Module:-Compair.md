@@ -28,3 +28,5 @@ Logic Section  outputs
 * **X** - XOR goes high (+5V) if one input is in its window and the other one is not
 * **F** - FLIP FLOP changes state between 0V and +5V whenever XOR goes high
 
+## So, what can i do with this!?
+*...
