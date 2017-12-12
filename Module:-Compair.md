@@ -1,6 +1,6 @@
 # Compair
 
-![Compair](images/CompairNew.png)
+![Compair](https://github.com/phdsg/PvC/blob/master/images/CompairNew.PNG)
 
 _... is a Dual Window Comparator inspired by the joranalogue compare2._
 
