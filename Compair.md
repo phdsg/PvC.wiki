@@ -1,4 +1,3 @@
-# Compair
 
 ![Compair](https://github.com/phdsg/PvC/blob/master/images/Compair.png)
 
