@@ -4,9 +4,11 @@
 _... is a Dual Window Comparator inspired by the joranalogue compare2._
 
 ## What does it do?
-**Compair** checks if an input is within a specified voltage range.
+**Compair** checks if an input is within a specified voltage range. 
 
-## What do the controls do?
+
+## Controls
+
 The compare window is controlled by two parameters.
 * **POSITION** knob sets the center of the window to a value between -5V and +5V (OV default).
 * **WIDTH** knob sets the size of the window to values between 0.01V and 10V (5V default).
@@ -19,18 +21,18 @@ Lights to the left/right of each input indicate whether the signal is below or a
 
 The buttons marked "A" and "B" invert their channel's output to the logic section.
 
-## What comes out of this?
-### Channel outputs
+## Outputs
+
+### Channels
 * **G** - GATE goes high (+5V) if the input is within the window
 * **!G** - NOT goes high (+5V) if the input is outside the window
 
-### Logic Section  outputs
+### Logic Section
 * **A** - AND goes high (+5V) if both inputs are in their windows
 * **O** - OR  goes high (+5V) if either input is within its window
 * **X** - XOR goes high (+5V) if one input is in its window and the other one is not
 * **F** - FLIP FLOP changes state between 0V and +5V whenever XOR goes high
 
 ## So, what can i do with this!?
-
-... i'm currently working on some example patches. the ones i already uploaded are still a work in progress and might change. in their final version each patch will have some note modules that explain a little bit and give some hints.
-feel free to submit patch-ideas to the issue tracker.
+*... i'm currently working on some example patches. the ones i already uploaded are still a work in progress and might change. in their final version each patch will have some note modules that explain a little bit and give some hints.
+feel free to submit patch-ideas to the issue tracker.*
