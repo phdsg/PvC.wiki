@@ -9,7 +9,7 @@ _... is a Dual Window Comparator inspired by the joranalogue compare2._
 ## Controls
 
 The compare window is controlled by two parameters.
-* **POSITION** knob sets the center of the window to a value between -5V and +5V (OV default).
+* **POSITION** knob sets the center of the window to a value between -5V and +5V (0V default).
 * **WIDTH** knob sets the size of the window to values between 0.01V and 10V (5V default).
 
 CV inputs for each parameter are added to the voltage set by the knobs.
