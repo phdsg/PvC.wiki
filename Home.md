@@ -1,6 +1,6 @@
 Welcome to the PvC wiki!
 
-![PvC Modules](https://github.com/phdsg/PvC/images/AllModules.png)
+![PvC Modules](https://github.com/phdsg/PvC/blob/master/images/AllModules.png)
 
 ... drafting some documentation for my modules.
 
