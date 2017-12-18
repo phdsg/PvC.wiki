@@ -17,9 +17,12 @@ CV inputs for each parameter are added to the voltage set by the knobs.
 
 Inputs on channel B are normalized to their counterpart on channel A.
 
-Lights to the left/right of each input indicate whether the signal is below or above the window limits.
+Compare lights beside each input indicate whether the signal is inside, below or above the window limits.
+* **BLUE** - below
+* **RED** - above
+* **WHITE** - inside
 
-The buttons marked "A" and "B" invert their channel's output to the logic section.
+The lights also function as toggles inverting their channel's output to the logic section.
 
 ## Outputs
 
