@@ -1,6 +1,4 @@
-#PvC Modules
-
-##Manual
+# Manuals
 
 ![PvC Modules](https://github.com/phdsg/PvC/blob/master/images/AllModules.png)
 
