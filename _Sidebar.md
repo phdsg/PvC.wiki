@@ -1,4 +1,4 @@
 ## [PvC Modules](Home)
 ### Manuals
-* [Compair](Compair)
-* [VuBar](VuBar)
+[Compair](Compair)  
+[VuBar](VuBar)
