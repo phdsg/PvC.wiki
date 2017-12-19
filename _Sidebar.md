@@ -1,3 +1,3 @@
-[HOME](Home)
+[PvC Modules](Home)
 * [Compair](Compair)
 * [VuBar](Vubar)
