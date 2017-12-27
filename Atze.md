@@ -1,4 +1,4 @@
-... is a dual voltage controlled attenuverter
+_... is a dual voltage controlled attenuverter_
 
 ## params
 scale [-2..2]  
