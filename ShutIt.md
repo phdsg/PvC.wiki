@@ -1,2 +1,2 @@
-... is a quad trigger-mute module
+_... is a quad trigger-mute module_
 
