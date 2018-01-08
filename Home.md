@@ -5,11 +5,4 @@
 
 _... still drafting the documentation for most of the modules._
 
-* [Atze](Atze)
 * [Compair](Compair)
-* [Oomph](Oomph)
-* [ShutIt](ShutIt)
-* [SumIt](SumIt)
-* [Trickle](Trickle)
-* [Vamps](Vamps)
-* [VuBar](VuBar)
